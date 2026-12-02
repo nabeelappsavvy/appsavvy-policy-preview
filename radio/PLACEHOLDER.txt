@@ -1,0 +1,3 @@
+Prepared slot for appsavvy.ca/radio/* (station catalogues + logos).
+INTENTIONALLY EMPTY — do not publish the catalogue bundle from
+~/workspace/apps/radio-clones/neutral-host/ until Nabeel confirms the host pick (GQ 1).
